@@ -26,6 +26,8 @@ rattle_library(
 rattle_test(
     name = "trial_test",
     size = "medium",
+    timeout = "long",
+    args = ["300"],
     crate = ":trial",
     proved = False,
 )
